@@ -4,7 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Clarissa Wangsa — Project Manager & Creative Director</title>
+<title>Clarissa Wangsa — Project Manager</title>
+<meta name="description" content="Jakarta-based Project Manager leading interactive digital experiences, brand activations, AI &amp; embedded installations, and Roblox worlds from concept to live delivery.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clarissa Wangsa — Project Manager">
+<meta property="og:description" content="Jakarta-based Project Manager leading interactive digital experiences, brand activations, and creative tech projects from concept to live delivery.">
+<meta property="og:url" content="https://clarissawangsa.github.io/PortfolioClarissaWangsa/">
+<meta property="og:image" content="https://clarissawangsa.github.io/PortfolioClarissaWangsa/foto-cv.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0a0a'/%3E%3Crect x='2' y='2' width='60' height='60' fill='none' stroke='%23c8b89a' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23c8b89a' font-family='Georgia,serif' font-size='26'%3ECW%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -14,11 +22,16 @@
   --black: #0a0a0a;
   --white: #f5f2ed;
   --accent: #c8b89a;
-  --muted: #6b6760;
+  --muted: #9e988e;
   --line: rgba(200,184,154,0.25);
   --font-display: 'DM Serif Display', serif;
   --font-mono: 'DM Mono', monospace;
   --font-sans: 'Syne', sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
 html { scroll-behavior: smooth; }
@@ -151,12 +164,12 @@ h1 em { font-style: italic; color: var(--accent); }
 .hero-cta:hover { color: var(--black); border-color: var(--accent); }
 .hero-stats { display: flex; gap: 48px; margin-top: 60px; padding-top: 40px; border-top: 1px solid var(--line); }
 .stat-num { font-family: var(--font-display); font-size: 42px; color: var(--white); line-height: 1; }
-.stat-label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.2em; color: var(--muted); text-transform: uppercase; margin-top: 6px; }
+.stat-label { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.16em; color: var(--muted); text-transform: uppercase; margin-top: 6px; }
 
 /* ── Section base ── */
 section { padding: 100px 60px; border-bottom: 1px solid var(--line); }
 .section-tag {
-  font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.3em;
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.25em;
   text-transform: uppercase; color: var(--accent); margin-bottom: 16px;
   display: flex; align-items: center; gap: 10px;
 }
@@ -198,7 +211,7 @@ h2 em { font-style: italic; color: var(--accent); }
 /* ── Capabilities ── */
 .cap-group { margin-bottom: 28px; }
 .cap-group-label {
-  font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.25em;
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.2em;
   text-transform: uppercase; color: var(--muted); margin-bottom: 12px;
 }
 .cap-tags { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -214,11 +227,11 @@ h2 em { font-style: italic; color: var(--accent); }
   display: grid; grid-template-columns: 220px 1fr 1fr 40px;
   gap: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--line);
 }
-.exp-header span { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); }
+.exp-header span { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
 .exp-row {
   display: grid; grid-template-columns: 220px 1fr 1fr 40px;
   gap: 20px; padding: 28px 0; border-bottom: 1px solid var(--line);
-  transition: background 0.3s; align-items: start;
+  transition: background 0.3s; align-items: start; cursor: pointer;
 }
 .exp-row:hover { background: rgba(200,184,154,0.03); }
 .exp-year { font-family: var(--font-mono); font-size: 11px; color: var(--muted); letter-spacing: 0.1em; padding-top: 3px; }
@@ -228,12 +241,13 @@ h2 em { font-style: italic; color: var(--accent); }
 .exp-row.open .exp-desc { display: block; }
 .exp-desc p { font-size: 13px; color: var(--muted); line-height: 1.7; margin-bottom: 12px; }
 .exp-bullet-list { list-style: none; }
-.exp-bullet-list li { font-size: 13px; color: rgba(245,242,237,0.5); padding: 4px 0 4px 16px; position: relative; }
+.exp-bullet-list li { font-size: 13px; color: rgba(245,242,237,0.72); padding: 4px 0 4px 16px; position: relative; }
 .exp-bullet-list li::before { content: '—'; position: absolute; left: 0; color: var(--accent); }
 .exp-toggle {
   font-size: 20px; color: var(--muted); transition: transform 0.3s, color 0.3s;
-  cursor: pointer; justify-self: end; padding-top: 2px; user-select: none;
+  cursor: pointer; justify-self: end; padding-top: 2px; user-select: none; line-height: 1;
 }
+.exp-row:hover .exp-toggle { color: var(--accent); }
 .exp-row.open .exp-toggle { transform: rotate(45deg); color: var(--accent); }
 
 /* ── Projects ── */
@@ -244,7 +258,7 @@ h2 em { font-style: italic; color: var(--accent); }
   min-height: 390px; display: flex; flex-direction: column; justify-content: space-between;
 }
 .project-card:hover { background: rgba(200,184,154,0.05); }
-.project-num { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.2em; color: var(--muted); margin-bottom: 20px; }
+.project-num { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.18em; color: var(--muted); margin-bottom: 20px; }
 .project-thumb {
   width: 100%; aspect-ratio: 16/9; overflow: hidden;
   border: 1px solid var(--line); background: #111; margin-bottom: 24px;
@@ -255,18 +269,18 @@ h2 em { font-style: italic; color: var(--accent); }
 }
 .project-thumb-placeholder {
   width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
-  font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.2em;
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.2em;
   color: var(--muted); text-transform: uppercase;
 }
 .project-card:hover .project-thumb img { filter: grayscale(0%); transform: scale(1.04); }
 .project-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
 .tag {
-  font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.15em;
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em;
   text-transform: uppercase; color: var(--accent);
-  border: 1px solid rgba(200,184,154,0.3); padding: 4px 8px;
+  border: 1px solid rgba(200,184,154,0.3); padding: 4px 9px;
 }
 .project-name { font-family: var(--font-display); font-size: 24px; color: var(--white); line-height: 1.2; margin-bottom: 8px; }
-.project-client { font-family: var(--font-mono); font-size: 11px; color: var(--muted); letter-spacing: 0.1em; }
+.project-client { font-family: var(--font-mono); font-size: 12px; color: var(--muted); letter-spacing: 0.04em; }
 .project-arrow { position: absolute; bottom: 40px; right: 40px; font-size: 20px; color: var(--muted); transition: transform 0.3s, color 0.3s; }
 .project-card:hover .project-arrow { transform: translate(4px, -4px); color: var(--accent); }
 
@@ -305,11 +319,11 @@ h2 em { font-style: italic; color: var(--accent); }
   font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.2em;
   color: var(--muted); text-transform: uppercase;
 }
-.modal-section-tag { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--accent); margin-bottom: 16px; }
+.modal-section-tag { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--accent); margin-bottom: 16px; }
 .modal-title { font-family: var(--font-display); font-size: 48px; line-height: 1; margin-bottom: 8px; }
 .modal-client { font-family: var(--font-mono); font-size: 13px; color: var(--muted); margin-bottom: 32px; letter-spacing: 0.1em; }
 .modal-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 24px; padding: 24px 32px; border: 1px solid var(--line); }
-.meta-item-label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+.meta-item-label { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
 .meta-item-val { font-size: 14px; color: var(--white); }
 .meta-tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .modal-divider { border: none; border-top: 1px solid var(--line); margin: 40px 0; }
@@ -402,7 +416,7 @@ h2 em { font-style: italic; color: var(--accent); }
 .slide-btn.next { right: 16px; }
 .slide-counter {
   position: absolute; top: 16px; right: 16px;
-  font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.2em;
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.16em;
   color: var(--accent); background: rgba(10,10,10,0.7); padding: 6px 12px;
   border: 1px solid var(--line); z-index: 10;
 }
@@ -440,8 +454,8 @@ h2 em { font-style: italic; color: var(--accent); }
 .contact-group + .contact-group { margin-top: 32px; }
 .contact-label {
   padding-bottom: 14px; border-bottom: 1px solid var(--line);
-  font-family: var(--font-mono); font-size: 10px;
-  letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent);
+  font-family: var(--font-mono); font-size: 11px;
+  letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent);
 }
 
 /* ── Footer ── */
@@ -450,7 +464,7 @@ footer {
   justify-content: space-between; align-items: center;
 }
 .footer-copy { font-family: var(--font-mono); font-size: 11px; color: var(--muted); letter-spacing: 0.1em; }
-.footer-right { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); }
+.footer-right { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
 
 /* ── Animations ── */
 @keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
@@ -482,33 +496,33 @@ h1 { animation: fadeUp 0.8s ease 0.2s both; }
 @media (max-width: 600px) {
   /* Nav */
   nav { padding: 18px 20px; }
-  .nav-links { gap: 16px; }
-  .nav-links a { font-size: 9px; letter-spacing: 0.12em; }
-  .nav-logo { font-size: 10px; }
+  .nav-links { gap: 14px; }
+  .nav-links a { font-size: 11px; letter-spacing: 0.1em; }
+  .nav-logo { font-size: 11px; }
 
   /* Hero */
   #hero { padding: 100px 20px 52px; gap: 0; }
   h1 { font-size: clamp(44px, 13vw, 64px); margin-bottom: 28px; }
-  .hero-tag { font-size: 10px; margin-bottom: 20px; }
+  .hero-tag { font-size: 11px; margin-bottom: 20px; }
   .hero-desc { font-size: 14px; max-width: 100%; margin-bottom: 32px; }
   .hero-right { margin-top: 32px; }
   .hero-stats { gap: 28px; margin-top: 40px; padding-top: 28px; flex-wrap: wrap; }
   .stat-num { font-size: 32px; }
-  .stat-label { font-size: 9px; }
-  .hero-cta { font-size: 10px; padding: 14px 22px; }
+  .stat-label { font-size: 11px; }
+  .hero-cta { font-size: 11px; padding: 14px 22px; }
 
   /* Sections */
   section { padding: 56px 20px; }
   h2 { font-size: clamp(28px, 9vw, 44px); margin-bottom: 40px; }
   #about h2 { font-size: clamp(26px, 8vw, 36px); margin-bottom: 20px; }
-  .section-tag { font-size: 9px; }
+  .section-tag { font-size: 11px; }
 
   /* About */
   #about { grid-template-columns: 1fr; gap: 44px; }
   .about-left { grid-template-columns: 1fr; gap: 0; }
   .profile-photo-wrap { max-width: 100%; aspect-ratio: 4/3; margin-bottom: 24px; }
   .about-body { font-size: 15px; line-height: 1.75; }
-  .cap-tag { font-size: 10px; padding: 5px 12px; }
+  .cap-tag { font-size: 11px; padding: 5px 12px; }
   .cap-group { margin-bottom: 20px; }
 
   /* Experience */
@@ -517,7 +531,7 @@ h1 { animation: fadeUp 0.8s ease 0.2s both; }
     grid-template-columns: 1fr auto; 
     gap: 12px; padding: 20px 0;
   }
-  .exp-year { font-size: 10px; grid-column: 1 / 3; margin-bottom: 2px; }
+  .exp-year { font-size: 11px; grid-column: 1 / 3; margin-bottom: 2px; }
   .exp-company { font-size: 14px; }
   .exp-role { font-size: 11px; }
   .exp-desc { grid-column: 1 / 3; }
@@ -531,7 +545,7 @@ h1 { animation: fadeUp 0.8s ease 0.2s both; }
   .project-name { font-size: 20px; }
   .project-arrow { bottom: 24px; right: 24px; }
   .see-more-wrap { margin-top: 40px; }
-  .see-more-btn { font-size: 10px; padding: 14px 28px; }
+  .see-more-btn { font-size: 11px; padding: 14px 28px; }
 
   /* Modal */
   .modal {
@@ -543,7 +557,7 @@ h1 { animation: fadeUp 0.8s ease 0.2s both; }
     max-height: none;
   }
   .modal-overlay { align-items: center; }
-  .modal-close { top: 20px; right: 20px; font-size: 9px; }
+  .modal-close { top: 20px; right: 20px; font-size: 11px; }
   .modal-title { font-size: 32px; }
   .modal-client { font-size: 11px; margin-bottom: 28px; }
   .modal-meta { grid-template-columns: 1fr 1fr; gap: 16px; padding: 20px; margin-bottom: 24px; }
@@ -613,7 +627,7 @@ h1 { animation: fadeUp 0.8s ease 0.2s both; }
     </div>
   </div>
   <div class="hero-right" style="position:relative;">
-    <p class="hero-desc">Project Manager & Creative Director based in Jakarta — bridging structure, strategy, and visual storytelling for brands that want to leave a mark.</p>
+    <p class="hero-desc">Project Manager based in Jakarta — leading interactive digital experiences, brand activations, and creative tech projects from concept to live delivery.</p>
     <a href="#projects" class="hero-cta">View Projects →</a>
   </div>
 </section>
@@ -690,11 +704,11 @@ h1 { animation: fadeUp 0.8s ease 0.2s both; }
     <span></span>
   </div>
 
-  <div class="exp-row" id="exp0" onclick="toggleExp('exp0')">
+  <div class="exp-row" id="exp0" role="button" tabindex="0" aria-expanded="false" onclick="toggleExp('exp0')" onkeydown="handleExpKey(event, 'exp0')">
     <div class="exp-year">2023 — Present</div>
     <div class="exp-company">Unictive Media</div>
     <div class="exp-role">Project Manager</div>
-    <!-- <div class="exp-toggle">+</div> -->
+    <div class="exp-toggle" aria-hidden="true">+</div>
     <div class="exp-desc">
       <p>Led end-to-end delivery of interactive digital projects, creating engaging and immersive experiences for brands across various industries.</p>
       <ul class="exp-bullet-list">
@@ -706,11 +720,11 @@ h1 { animation: fadeUp 0.8s ease 0.2s both; }
     </div>
   </div>
 
-  <div class="exp-row" id="exp1" onclick="toggleExp('exp1')"> 
+  <div class="exp-row" id="exp1" role="button" tabindex="0" aria-expanded="false" onclick="toggleExp('exp1')" onkeydown="handleExpKey(event, 'exp1')">
     <div class="exp-year">2022 — Present</div>
     <div class="exp-company">Unictive Media</div>
     <div class="exp-role">Digital Marketing Specialist</div>
-    <!-- <div class="exp-toggle" >+</div> -->
+    <div class="exp-toggle" aria-hidden="true">+</div>
     <div class="exp-desc">
       <p>Managed the company's digital presence — social media, paid advertising, and SEO.</p>
       <ul class="exp-bullet-list">
@@ -721,11 +735,11 @@ h1 { animation: fadeUp 0.8s ease 0.2s both; }
     </div>
   </div>
 
-  <div class="exp-row" id="exp2" onclick="toggleExp('exp2')">
+  <div class="exp-row" id="exp2" role="button" tabindex="0" aria-expanded="false" onclick="toggleExp('exp2')" onkeydown="handleExpKey(event, 'exp2')">
     <div class="exp-year">2020 — 2024</div>
     <div class="exp-company">iQuartz, Singapore</div>
     <div class="exp-role">Digital Marketing Specialist</div>
-    <!-- <div class="exp-toggle" onclick="toggleExp('exp2')">+</div> -->
+    <div class="exp-toggle" aria-hidden="true">+</div>
     <div class="exp-desc">
       <p>Managed end-to-end social media strategies to enhance brand presence and engagement.</p>
       <ul class="exp-bullet-list">
@@ -736,11 +750,11 @@ h1 { animation: fadeUp 0.8s ease 0.2s both; }
     </div>
   </div>
 
-  <div class="exp-row" id="exp3" onclick="toggleExp('exp3')">
+  <div class="exp-row" id="exp3" role="button" tabindex="0" aria-expanded="false" onclick="toggleExp('exp3')" onkeydown="handleExpKey(event, 'exp3')">
     <div class="exp-year">2022</div>
     <div class="exp-company">Sinema Malam Minggu</div>
     <div class="exp-role">Digital Marketing Associate</div>
-    <!-- <div class="exp-toggle" >+</div> -->
+    <div class="exp-toggle" aria-hidden="true">+</div>
     <div class="exp-desc">
       <p>Built SEO strategy and created content for website and social media.</p>
       <ul class="exp-bullet-list">
@@ -751,11 +765,11 @@ h1 { animation: fadeUp 0.8s ease 0.2s both; }
     </div>
   </div>
 
-  <div class="exp-row" id="exp4" onclick="toggleExp('exp4')">
+  <div class="exp-row" id="exp4" role="button" tabindex="0" aria-expanded="false" onclick="toggleExp('exp4')" onkeydown="handleExpKey(event, 'exp4')">
     <div class="exp-year">2020 — 2022</div>
     <div class="exp-company">Vivore</div>
     <div class="exp-role">Graphic Designer</div>
-    <!-- <div class="exp-toggle" >+</div> -->
+    <div class="exp-toggle" aria-hidden="true">+</div>
     <div class="exp-desc">
       <p>Created visual assets for branding, campaigns, and social media.</p>
       <ul class="exp-bullet-list">
@@ -765,11 +779,11 @@ h1 { animation: fadeUp 0.8s ease 0.2s both; }
     </div>
   </div>
 
-  <div class="exp-row" id="exp5" onclick="toggleExp('exp5')">
+  <div class="exp-row" id="exp5" role="button" tabindex="0" aria-expanded="false" onclick="toggleExp('exp5')" onkeydown="handleExpKey(event, 'exp5')">
     <div class="exp-year">2020 — 2021</div>
     <div class="exp-company">PT Cahaya Bangunan Baru</div>
     <div class="exp-role">Digital Team Lead</div>
-    <!-- <div class="exp-toggle" >+</div> -->
+    <div class="exp-toggle" aria-hidden="true">+</div>
     <div class="exp-desc">
       <p>Led digital team and drove measurable engagement growth.</p>
       <ul class="exp-bullet-list">
@@ -781,11 +795,11 @@ h1 { animation: fadeUp 0.8s ease 0.2s both; }
     </div>
   </div>
 
-  <div class="exp-row" id="exp6" onclick="toggleExp('exp6')">
+  <div class="exp-row" id="exp6" role="button" tabindex="0" aria-expanded="false" onclick="toggleExp('exp6')" onkeydown="handleExpKey(event, 'exp6')">
     <div class="exp-year">2020 — 2021</div>
     <div class="exp-company">Wedding by Renjana</div>
     <div class="exp-role">Graphic Designer</div>
-    <!-- <div class="exp-toggle" >+</div> -->
+    <div class="exp-toggle" aria-hidden="true">+</div>
     <div class="exp-desc">
       <p>Created concepts and visual assets for client campaigns across online and offline channels.</p>
       <ul class="exp-bullet-list">
@@ -794,11 +808,11 @@ h1 { animation: fadeUp 0.8s ease 0.2s both; }
     </div>
   </div>
 
-  <div class="exp-row" id="exp7" onclick="toggleExp('exp7')">
+  <div class="exp-row" id="exp7" role="button" tabindex="0" aria-expanded="false" onclick="toggleExp('exp7')" onkeydown="handleExpKey(event, 'exp7')">
     <div class="exp-year">2019</div>
     <div class="exp-company">Leo Burnett Indonesia</div>
     <div class="exp-role">Art Director Intern</div>
-    <!-- <div class="exp-toggle" >+</div> -->
+    <div class="exp-toggle" aria-hidden="true">+</div>
     <div class="exp-desc">
       <p>Developed campaign ideas and executed visual assets for integrated campaigns.</p>
       <ul class="exp-bullet-list">
@@ -807,11 +821,11 @@ h1 { animation: fadeUp 0.8s ease 0.2s both; }
     </div>
   </div>
 
-  <div class="exp-row" id="exp8" onclick="toggleExp('exp8')">
+  <div class="exp-row" id="exp8" role="button" tabindex="0" aria-expanded="false" onclick="toggleExp('exp8')" onkeydown="handleExpKey(event, 'exp8')">
     <div class="exp-year">2019</div>
     <div class="exp-company">McCann Worldgroup Indonesia</div>
     <div class="exp-role">Art Director Intern</div>
-    <!-- <div class="exp-toggle" +</div> -->
+    <div class="exp-toggle" aria-hidden="true">+</div>
     <div class="exp-desc">
       <p>Created campaign concepts and visual executions across multiple channels.</p>
       <ul class="exp-bullet-list">
@@ -820,11 +834,11 @@ h1 { animation: fadeUp 0.8s ease 0.2s both; }
     </div>
   </div>
 
-  <div class="exp-row" id="exp9" onclick="toggleExp('exp9')">
+  <div class="exp-row" id="exp9" role="button" tabindex="0" aria-expanded="false" onclick="toggleExp('exp9')" onkeydown="handleExpKey(event, 'exp9')">
     <div class="exp-year">2019</div>
     <div class="exp-company">GREYnJ Thailand</div>
     <div class="exp-role">Art Director Intern</div>
-    <!-- <div class="exp-toggle" >+</div> -->
+    <div class="exp-toggle" aria-hidden="true">+</div>
     <div class="exp-desc">
       <p>Developed creative concepts and key visuals for campaigns.</p>
       <ul class="exp-bullet-list">
@@ -833,11 +847,11 @@ h1 { animation: fadeUp 0.8s ease 0.2s both; }
     </div>
   </div>
 
-  <div class="exp-row" id="exp10" onclick="toggleExp('exp10')">
+  <div class="exp-row" id="exp10" role="button" tabindex="0" aria-expanded="false" onclick="toggleExp('exp10')" onkeydown="handleExpKey(event, 'exp10')">
     <div class="exp-year">2019</div>
     <div class="exp-company">Binus University</div>
     <div class="exp-role">Graphic Designer Intern</div>
-    <!-- <div class="exp-toggle" +</div> -->
+    <div class="exp-toggle" aria-hidden="true">+</div>
     <div class="exp-desc">
       <p>Designed books and materials for the School of Design.</p>
     </div>
@@ -945,14 +959,14 @@ h1 { animation: fadeUp 0.8s ease 0.2s both; }
 </section>
 
 <footer>
-  <div class="footer-copy">© 2025 Clarissa Wangsa — Jakarta, Indonesia</div>
+  <div class="footer-copy">© 2026 Clarissa Wangsa — Jakarta, Indonesia</div>
   <div class="footer-right">Designed with intention</div>
 </footer>
 
 <!-- MODAL -->
 <div class="modal-overlay" id="modalOverlay" onclick="closeOnBg(event)">
-  <div class="modal" id="modal">
-    <button class="modal-close" onclick="closeModal()">Close</button>
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Project details">
+    <button class="modal-close" type="button" aria-label="Close project modal" onclick="closeModal()">Close</button>
     <div id="modalContent"></div>
   </div>
 </div>
@@ -966,6 +980,9 @@ var my = window.innerHeight / 2;
 var rx = mx, ry = my;
 
 document.addEventListener('mousemove', function(e) {
+  var overMedia = e.target && e.target.closest && e.target.closest('iframe, video');
+  cur.style.opacity = overMedia ? '0' : '1';
+  ring.style.opacity = overMedia ? '0' : '';
   mx = e.clientX;
   my = e.clientY;
   cur.style.transform = 'translate(' + (mx - 4) + 'px,' + (my - 4) + 'px)';
@@ -978,7 +995,7 @@ document.addEventListener('mousemove', function(e) {
   requestAnimationFrame(animRing);
 })();
 
-var hoverEls = document.querySelectorAll('a, button, .project-card, .exp-toggle, .cap-tag');
+var hoverEls = document.querySelectorAll('a, button, .project-card, .exp-row, .cap-tag');
 hoverEls.forEach(function(el) {
   el.addEventListener('mouseenter', function() { ring.classList.add('big'); });
   el.addEventListener('mouseleave', function() { ring.classList.remove('big'); });
@@ -986,7 +1003,16 @@ hoverEls.forEach(function(el) {
 
 // ── Experience toggle ──
 function toggleExp(id) {
-  document.getElementById(id).classList.toggle('open');
+  var row = document.getElementById(id);
+  var isOpen = row.classList.toggle('open');
+  row.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+}
+
+function handleExpKey(e, id) {
+  if (e.key === 'Enter' || e.key === ' ') {
+    e.preventDefault();
+    toggleExp(id);
+  }
 }
 
 // ── Project data ──
@@ -1328,12 +1354,12 @@ function buildSlideshow(images, title) {
     return '<div class="slide' + (i === 0 ? ' active' : '') + '">' + buildSlideMedia(src, title + ' ' + (i+1)) + '</div>';
   }).join('');
   var dots = images.map(function(_, i) {
-    return '<button class="slide-dot' + (i === 0 ? ' active' : '') + '" onclick="goSlide(' + i + ')"></button>';
+    return '<button class="slide-dot' + (i === 0 ? ' active' : '') + '" type="button" aria-label="Go to slide ' + (i+1) + '" onclick="goSlide(' + i + ')"></button>';
   }).join('');
   return '<div class="modal-slideshow" id="slideshow">' +
     slides +
-    '<button class="slide-btn prev" onclick="prevSlide()">‹</button>' +
-    '<button class="slide-btn next" onclick="nextSlide()">›</button>' +
+    '<button class="slide-btn prev" type="button" aria-label="Previous slide" onclick="prevSlide()">‹</button>' +
+    '<button class="slide-btn next" type="button" aria-label="Next slide" onclick="nextSlide()">›</button>' +
     '<div class="slide-nav">' + dots + '</div>' +
     '<div class="slide-counter" id="slideCounter">1 / ' + images.length + '</div>' +
     '</div>';
@@ -1452,6 +1478,13 @@ function closeModal() {
 function closeOnBg(e) {
   if (e.target === document.getElementById('modalOverlay')) closeModal();
 }
+
+document.addEventListener('keydown', function(e) {
+  if (!document.getElementById('modalOverlay').classList.contains('open')) return;
+  if (e.key === 'Escape') closeModal();
+  if (e.key === 'ArrowRight') nextSlide();
+  if (e.key === 'ArrowLeft') prevSlide();
+});
 </script>
 </body>
 </html>

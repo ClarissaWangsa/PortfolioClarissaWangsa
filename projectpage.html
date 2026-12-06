@@ -4,7 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>All Projects — Clarissa Wangsa</title>
+<title>All Projects — Clarissa Wangsa (Project Manager)</title>
+<meta name="description" content="Full project portfolio of Clarissa Wangsa, Project Manager — interactive installations, Roblox experiences, AI activations, and brand campaigns.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="All Projects — Clarissa Wangsa">
+<meta property="og:description" content="Interactive installations, Roblox worlds, AI activations, and brand campaigns led end-to-end.">
+<meta property="og:url" content="https://clarissawangsa.github.io/PortfolioClarissaWangsa/projectpage.html">
+<meta property="og:image" content="https://clarissawangsa.github.io/PortfolioClarissaWangsa/foto-cv.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0a0a'/%3E%3Crect x='2' y='2' width='60' height='60' fill='none' stroke='%23c8b89a' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23c8b89a' font-family='Georgia,serif' font-size='26'%3ECW%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -14,11 +22,16 @@
   --black: #0a0a0a;
   --white: #f5f2ed;
   --accent: #c8b89a;
-  --muted: #6b6760;
+  --muted: #9e988e;
   --line: rgba(200,184,154,0.25);
   --font-display: 'DM Serif Display', serif;
   --font-mono: 'DM Mono', monospace;
   --font-sans: 'Syne', sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
 html { scroll-behavior: smooth; }
@@ -97,7 +110,7 @@ nav {
 }
 .page-header-inner { position: relative; max-width: 800px; }
 .page-tag {
-  font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.3em;
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.25em;
   text-transform: uppercase; color: var(--accent); margin-bottom: 20px;
   display: flex; align-items: center; gap: 10px;
 }
@@ -129,11 +142,11 @@ nav {
   display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
 }
 .filter-label {
-  font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.2em;
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.18em;
   text-transform: uppercase; color: var(--muted); margin-right: 8px;
 }
 .filter-btn {
-  font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em;
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em;
   text-transform: uppercase; color: var(--muted);
   border: 1px solid var(--line); padding: 8px 16px;
   background: none; cursor: pointer; transition: all 0.3s;
@@ -173,16 +186,16 @@ nav {
 .project-card:hover .project-card-thumb img { filter: grayscale(0%); transform: scale(1.04); }
 .thumb-placeholder {
   width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
-  font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.2em;
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.2em;
   color: var(--muted); text-transform: uppercase;
 }
 
-.project-num { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.2em; color: var(--muted); margin-bottom: 24px; }
+.project-num { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.18em; color: var(--muted); margin-bottom: 24px; }
 .project-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
 .tag {
-  font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.15em;
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em;
   text-transform: uppercase; color: var(--accent);
-  border: 1px solid rgba(200,184,154,0.3); padding: 4px 8px;
+  border: 1px solid rgba(200,184,154,0.3); padding: 4px 9px;
 }
 .project-name {
   font-family: var(--font-display);
@@ -190,7 +203,7 @@ nav {
   line-height: 1.2; margin-bottom: 8px;
 }
 .project-card.featured .project-name { font-size: 30px; }
-.project-client { font-family: var(--font-mono); font-size: 11px; color: var(--muted); letter-spacing: 0.1em; }
+.project-client { font-family: var(--font-mono); font-size: 12px; color: var(--muted); letter-spacing: 0.04em; }
 .project-arrow {
   position: absolute; bottom: 40px; right: 40px;
   font-size: 20px; color: var(--muted); transition: transform 0.3s, color 0.3s;
@@ -281,16 +294,16 @@ nav {
 .slide-btn.next { right: 16px; }
 .slide-counter {
   position: absolute; top: 16px; right: 16px;
-  font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.2em;
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.16em;
   color: var(--accent); background: rgba(10,10,10,0.7); padding: 6px 12px;
   border: 1px solid var(--line); z-index: 10;
 }
 
-.modal-section-tag { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--accent); margin-bottom: 16px; }
+.modal-section-tag { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--accent); margin-bottom: 16px; }
 .modal-title { font-family: var(--font-display); font-size: 48px; line-height: 1; margin-bottom: 8px; }
 .modal-client { font-family: var(--font-mono); font-size: 13px; color: var(--muted); margin-bottom: 32px; letter-spacing: 0.1em; }
 .modal-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 24px; padding: 24px 32px; border: 1px solid var(--line); }
-.meta-item-label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+.meta-item-label { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
 .meta-item-val { font-size: 14px; color: var(--white); }
 .meta-tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .modal-divider { border: none; border-top: 1px solid var(--line); margin: 40px 0; }
@@ -368,8 +381,8 @@ nav {
 .contact-group + .contact-group { margin-top: 32px; }
 .contact-label {
   padding-bottom: 14px; border-bottom: 1px solid var(--line);
-  font-family: var(--font-mono); font-size: 10px;
-  letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent);
+  font-family: var(--font-mono); font-size: 11px;
+  letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent);
 }
 
 /* ── Footer ── */
@@ -379,7 +392,7 @@ footer {
   border-top: 1px solid var(--line);
 }
 .footer-copy { font-family: var(--font-mono); font-size: 11px; color: var(--muted); letter-spacing: 0.1em; }
-.footer-right { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); }
+.footer-right { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
 
 @keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
 
@@ -401,21 +414,21 @@ footer {
 @media (max-width: 600px) {
   /* Nav */
   nav { padding: 18px 20px; }
-  .nav-logo { font-size: 10px; }
+  .nav-logo { font-size: 11px; }
   .nav-links { gap: 14px; }
-  .nav-links a { font-size: 9px; letter-spacing: 0.1em; }
+  .nav-links a { font-size: 11px; letter-spacing: 0.1em; }
 
   /* Page header */
   .page-header { padding: 100px 20px 48px; }
   .page-header h1 { font-size: clamp(36px, 11vw, 56px); }
   .page-header p { font-size: 14px; }
-  .back-link { font-size: 10px; margin-bottom: 32px; }
-  .page-tag { font-size: 9px; }
+  .back-link { font-size: 11px; margin-bottom: 32px; }
+  .page-tag { font-size: 11px; }
 
   /* Filter */
   .filter-bar { padding: 16px 20px; gap: 8px; }
-  .filter-btn { font-size: 9px; padding: 6px 12px; }
-  .filter-label { font-size: 9px; }
+  .filter-btn { font-size: 11px; padding: 6px 12px; }
+  .filter-label { font-size: 11px; }
 
   /* Grid */
   .projects-section { padding: 24px 20px; }
@@ -440,7 +453,7 @@ footer {
     transform: translateY(60px);
   }
   .modal-overlay.open .modal { transform: translateY(0); }
-  .modal-close { top: 18px; right: 18px; font-size: 9px; }
+  .modal-close { top: 18px; right: 18px; font-size: 11px; }
   .modal-title { font-size: 30px; }
   .modal-client { font-size: 11px; margin-bottom: 24px; }
   .project-media-grid { display: block; height: auto; }
@@ -495,7 +508,7 @@ footer {
     <a href="index.html" class="back-link">Back to home</a>
     <div class="page-tag">All Work</div>
     <h1>Projects that<br><em>made impact</em></h1>
-    <p>A full view of the work — interactive experiences, brand campaigns, digital activations, and creative direction across industries and markets.</p>
+    <p>A full view of the work — interactive installations, Roblox worlds, AI activations, and brand campaigns led end-to-end as Project Manager.</p>
   </div>
 </div>
 
@@ -637,14 +650,14 @@ footer {
 </section>
 
 <footer>
-  <div class="footer-copy">© 2025 Clarissa Wangsa — Jakarta, Indonesia</div>
+  <div class="footer-copy">© 2026 Clarissa Wangsa — Jakarta, Indonesia</div>
   <div class="footer-right"><a href="index.html" style="color:var(--muted);text-decoration:none;">← Back to portfolio</a></div>
 </footer>
 
 <!-- MODAL -->
 <div class="modal-overlay" id="modalOverlay" onclick="closeOnBg(event)">
-  <div class="modal" id="modal">
-    <button class="modal-close" onclick="closeModal()">Close</button>
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Project details">
+    <button class="modal-close" type="button" aria-label="Close project modal" onclick="closeModal()">Close</button>
     <div id="modalContent"></div>
   </div>
 </div>
@@ -656,6 +669,9 @@ var ring = document.getElementById('cursor-ring');
 var mx = window.innerWidth / 2, my = window.innerHeight / 2;
 var rx = mx, ry = my;
 document.addEventListener('mousemove', function(e) {
+  var overMedia = e.target && e.target.closest && e.target.closest('iframe, video');
+  cur.style.opacity = overMedia ? '0' : '1';
+  ring.style.opacity = overMedia ? '0' : '';
   mx = e.clientX; my = e.clientY;
   cur.style.transform = 'translate(' + (mx - 4) + 'px,' + (my - 4) + 'px)';
 });
@@ -1026,12 +1042,12 @@ function buildSlideshow(images, title) {
     return '<div class="slide' + (i === 0 ? ' active' : '') + '">' + buildSlideMedia(src, title + ' ' + (i+1)) + '</div>';
   }).join('');
   var dots = images.map(function(_, i) {
-    return '<button class="slide-dot' + (i === 0 ? ' active' : '') + '" onclick="goSlide(' + i + ')"></button>';
+    return '<button class="slide-dot' + (i === 0 ? ' active' : '') + '" type="button" aria-label="Go to slide ' + (i+1) + '" onclick="goSlide(' + i + ')"></button>';
   }).join('');
   return '<div class="modal-slideshow" id="slideshow">' +
     slides +
-    '<button class="slide-btn prev" onclick="prevSlide()">&#8249;</button>' +
-    '<button class="slide-btn next" onclick="nextSlide()">&#8250;</button>' +
+    '<button class="slide-btn prev" type="button" aria-label="Previous slide" onclick="prevSlide()">&#8249;</button>' +
+    '<button class="slide-btn next" type="button" aria-label="Next slide" onclick="nextSlide()">&#8250;</button>' +
     '<div class="slide-nav">' + dots + '</div>' +
     '<div class="slide-counter" id="slideCounter">1 / ' + images.length + '</div>' +
     '</div>';
@@ -1189,6 +1205,13 @@ function closeModal() {
 function closeOnBg(e) {
   if (e.target === document.getElementById('modalOverlay')) closeModal();
 }
+
+document.addEventListener('keydown', function(e) {
+  if (!document.getElementById('modalOverlay').classList.contains('open')) return;
+  if (e.key === 'Escape') closeModal();
+  if (e.key === 'ArrowRight') nextSlide();
+  if (e.key === 'ArrowLeft') prevSlide();
+});
 </script>
 </body>
 </html>
