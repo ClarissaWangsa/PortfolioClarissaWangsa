@@ -248,9 +248,11 @@ nav {
   overflow: hidden; border: 1px solid var(--line); margin-bottom: 48px;
   background: #111;
 }
-.slide { position: absolute; inset: 0; opacity: 0; transition: opacity 0.5s ease; }
-.slide.active { opacity: 1; }
-.slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.slide { position: absolute; inset: 0; opacity: 0; pointer-events: none; transition: opacity 0.5s ease; }
+.slide.active { opacity: 1; pointer-events: auto; z-index: 1; }
+.slide img { width: 100%; height: 100%; object-fit: contain; display: block; background: #0d0d0d; }
+.slide img.is-landscape { object-fit: cover; background: #111; }
+.slide video { width: 100%; height: 100%; object-fit: contain; display: block; background: #000; }
 .slide-placeholder {
   width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
   font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.2em;
@@ -541,6 +543,66 @@ footer {
       </div>
       <span class="project-arrow">↗</span>
     </div>
+    <div class="project-card featured" onclick="openModal('proj4')" data-category="gamification interactive embedded">
+      <div>
+        <div class="project-num">04</div>
+        <div class="project-card-thumb"><img src="Project_Media/BYD Launching &amp; Tech Culture Fest/ThumbnailBYDTCF.jpg" alt="BYD Launching &amp; Tech Culture Fest"></div>
+        <div class="project-tags"><span class="tag">Gamification</span><span class="tag">Interactive</span><span class="tag">Embedded</span></div>
+        <div class="project-name">BYD Launching &amp; Tech Culture Fest</div>
+        <div class="project-client">BYD</div>
+      </div>
+      <span class="project-arrow">↗</span>
+    </div>
+    <div class="project-card featured" onclick="openModal('proj5')" data-category="gamification interactive embedded">
+      <div>
+        <div class="project-num">05</div>
+        <div class="project-card-thumb"><img src="Project_Media/Daihatsu GIIAS 2026/Thumbnaildaihatsu2026.jpg" alt="Daihatsu GIIAS 2026"></div>
+        <div class="project-tags"><span class="tag">Gamification</span><span class="tag">Interactive</span><span class="tag">Embedded</span></div>
+        <div class="project-name">Daihatsu GIIAS 2026</div>
+        <div class="project-client">Daihatsu Indonesia</div>
+      </div>
+      <span class="project-arrow">↗</span>
+    </div>
+    <div class="project-card featured" onclick="openModal('proj6')" data-category="gamification interactive embedded">
+      <div>
+        <div class="project-num">06</div>
+        <div class="project-card-thumb"><img src="Project_Media/BCA Gowes Kota Tua/Thumbnailgowes.jpg" alt="BCA Gowes Kota Tua"></div>
+        <div class="project-tags"><span class="tag">Gamification</span><span class="tag">Interactive</span><span class="tag">Embedded</span></div>
+        <div class="project-name">BCA Gowes Kota Tua</div>
+        <div class="project-client">BCA Learning Institute</div>
+      </div>
+      <span class="project-arrow">↗</span>
+    </div>
+    <div class="project-card featured" onclick="openModal('proj7')" data-category="gamification roblox">
+      <div>
+        <div class="project-num">07</div>
+        <div class="project-card-thumb"><img src="Project_Media/Paddle Pop Milkiverse/Thumbnailmilkiverse.jpg" alt="Paddle Pop Milkiverse"></div>
+        <div class="project-tags"><span class="tag">Gamification</span><span class="tag">Roblox</span></div>
+        <div class="project-name">Paddle Pop Milkiverse</div>
+        <div class="project-client">Paddle Pop</div>
+      </div>
+      <span class="project-arrow">↗</span>
+    </div>
+    <div class="project-card featured" onclick="openModal('proj8')" data-category="interactive">
+      <div>
+        <div class="project-num">08</div>
+        <div class="project-card-thumb"><img src="Project_Media/Interactive Particle System for BCA Solitaire/Thumbnailimlek.jpg" alt="Interactive Particle System for BCA Solitaire"></div>
+        <div class="project-tags"><span class="tag">Interactive</span></div>
+        <div class="project-name">Interactive Particle System for BCA Solitaire</div>
+        <div class="project-client">BCA</div>
+      </div>
+      <span class="project-arrow">↗</span>
+    </div>
+    <div class="project-card featured" onclick="openModal('proj9')" data-category="ai interactive embedded">
+      <div>
+        <div class="project-num">09</div>
+        <div class="project-card-thumb"><img src="Project_Media/Customized%20AI%20for%20Wardah%20%22Bigger%20Better%22/Thumbnailwardah.jpg" alt="Customized AI for Wardah &quot;Bigger Better&quot;"></div>
+        <div class="project-tags"><span class="tag">AI</span><span class="tag">Interactive</span><span class="tag">Embedded</span></div>
+        <div class="project-name">Customized AI for Wardah &quot;Bigger Better&quot;</div>
+        <div class="project-client">Wardah</div>
+      </div>
+      <span class="project-arrow">↗</span>
+    </div>
   </div>
   <nav class="pagination" id="pagination" aria-label="Project pages"></nav>
 </div>
@@ -672,6 +734,7 @@ var projects = {
     year: '2025', role: 'Project Manager',
     tags: ['Gamification', 'Interactive', 'Embedded'],
     images: [
+      'Project_Media/Interactive Games and Photo Booth @Daihatsu GIIAS/Thumbnaildaihatsu2025.jpg',
       'Project_Media/Interactive Games and Photo Booth @Daihatsu GIIAS/1.jpg',
       'Project_Media/Interactive Games and Photo Booth @Daihatsu GIIAS/2.jpg',
       'Project_Media/Interactive Games and Photo Booth @Daihatsu GIIAS/3.jpg',
@@ -702,6 +765,7 @@ var projects = {
     year: '2025', role: 'Project Manager',
     tags: ['Gamification', 'Interactive', 'Embedded'],
     images: [
+      'Project_Media/House of Goodness Fitbar/thumbnailfitbar.jpg',
       'Project_Media/House of Goodness Fitbar/1.jpg',
       'Project_Media/House of Goodness Fitbar/2.jpg',
       'Project_Media/House of Goodness Fitbar/3.jpg',
@@ -733,6 +797,7 @@ var projects = {
     year: '2023', role: 'Project Manager',
     tags: ['Gamification', 'Roblox'],
     images: [
+      'Project_Media/Petualangan Paddle Pop/thumbnailpaddlepop.jpg',
       'Project_Media/Petualangan Paddle Pop/1.jpg',
       'Project_Media/Petualangan Paddle Pop/2.jpg',
       'Project_Media/Petualangan Paddle Pop/3.jpg'
@@ -751,20 +816,214 @@ var projects = {
     outcome: `• Successfully launched on the Roblox platform.
 • Delivered the full project on time, according to the project information recorded in the portfolio source sheet.`,
     source: 'https://unictive.com/titan/detail/QEBU'
+  },
+  proj4: {
+    num: '04', title: 'BYD Launching & Tech Culture Fest', client: 'BYD',
+    year: '2026', role: 'Project Manager',
+    tags: ['Gamification', 'Interactive', 'Embedded'],
+    images: [
+      'Project_Media/BYD Launching & Tech Culture Fest/ThumbnailBYDTCF.jpg',
+      'Project_Media/BYD Launching & Tech Culture Fest/IMG_9737.jpg',
+      'Project_Media/BYD Launching & Tech Culture Fest/IMG_9756.jpg',
+      'Project_Media/BYD Launching & Tech Culture Fest/IMG_9771 (1).jpg',
+      'Project_Media/BYD Launching & Tech Culture Fest/4_Interactive Slider.mp4',
+      'Project_Media/BYD Launching & Tech Culture Fest/5_Interactive Pedal.mp4',
+      'Project_Media/BYD Launching & Tech Culture Fest/6_Interactive Andal.mp4',
+      'Project_Media/BYD Launching & Tech Culture Fest/7_Interctive Super Irit.mp4',
+      'Project_Media/BYD Launching & Tech Culture Fest/8_Interactive Senyap.mp4'
+    ],
+    overview: `An interactive event experience for BYD Tech Culture Fest — an automotive, technology, and lifestyle roadshow festival hosted by BYD Indonesia across multiple cities in 2026. Our team delivered the interactive installations for the Interactive & Challenge Zone, including the DM Technology Zone designed to showcase BYD's technology through hands-on gameplay and visual storytelling.`,
+    roleDetails: `Led end-to-end delivery of five distinct interactive installations from initial concept research through on-site deployment. Coordinated communication across the client, event organizer (EO), developers, and technical support teams, while helping evaluate and select feasible technical approaches to build custom experiences from scratch within a tight two-week timeline.`,
+    challenge: `Preparing five distinct interactive activations — each with a different concept, technology stack, and interaction mechanic — within a tight two-week timeline. Beyond building custom applications from the ground up, every system needed to integrate reliably with physical hardware and remain durable, portable, and roadshow-ready for repeated setup across multiple cities.`,
+    execution: `• Managed project scope, milestones, and timeline across five parallel interactive builds.
+• Coordinated communication and alignment between the client, event organizer (EO), developer team, and technical support team.
+• Collaborated with developers on technical research to select the most effective, feasible methods for building brand-new concepts from scratch within two weeks.
+• Oversaw hardware-software integration testing to ensure every installation was stable and roadshow-ready for multi-city deployment.
+• Coordinated on-site setup, pre-opening readiness checks, and event-day operational support to keep activations running smoothly.`,
+    deliverables: `A suite of five interactive installations built around BYD's DM GASS theme (Gesit, Andal, Super Irit, Senyap) and chassis technology:
+
+• Gesit (Agile): Interactive driving game connected to a physical BYD accelerator pedal — visitors step on the pedal to accelerate on screen, comparing the throttle response and agility of BYD's technology against an ICE vehicle.
+• Andal (Reliable): Dual-LED video installation illustrating the reliability difference between BYD and ICE vehicles across both inner-city commutes and long-distance trips.
+• Super Irit (Super Efficient): Digital efficiency calculator where visitors enter an origin and destination to see estimated travel distance, power usage, and fuel savings compared to a gasoline car.
+• Senyap (Quiet): Interactive cabin vibration comparison featuring a physical dashboard — visitors press the BYD start button or turn an ICE ignition key, then watch the water movement inside cups beneath each dashboard to compare vibration and cabin quietness.
+• DM Tech Slider: Giant physical sliding screen that creates a live chassis "scan" experience, dynamically revealing internal BYD chassis components and their functions as visitors move the slider.`,
+    outcome: `• Deployed for a 7-city roadshow experience across Indonesia.
+• Successfully delivered five custom interactive installations combining software, embedded hardware, and physical gameplay, built for high-traffic event conditions and all-age participation.
+• Secured repeat collaboration with both the client and event organizer (EO).`,
+    source: 'https://www.instagram.com/p/DfGeq3xkhfa/?img_index=1'
+  },
+  proj5: {
+    num: '05', title: 'Daihatsu GIIAS 2026', client: 'Daihatsu Indonesia',
+    year: '2026', role: 'Project Manager',
+    tags: ['Gamification', 'Interactive', 'Embedded'],
+    images: [
+      'Project_Media/Daihatsu GIIAS 2026/Thumbnaildaihatsu2026.jpg',
+      'Project_Media/Daihatsu GIIAS 2026/1_We Care For U.mp4',
+      'Project_Media/Daihatsu GIIAS 2026/2_Genuine vs Fake.mp4',
+      'Project_Media/Daihatsu GIIAS 2026/3_The Art of U.mp4',
+      'Project_Media/Daihatsu GIIAS 2026/4_Dance With U.mp4',
+      'Project_Media/Daihatsu GIIAS 2026/IMG_1764.jpg'
+    ],
+    overview: `An interactive booth experience for Daihatsu Indonesia at GIIAS 2026, combining technology, creativity, education, and entertainment into a single visitor journey. Our team built four distinct interactive installations — each powered by a different technical approach combining custom software, embedded hardware, and physical sensors.`,
+    roleDetails: `Led end-to-end delivery across four simultaneous interactive installations, from initial research and concept scoping through vendor coordination and on-site deployment at GIIAS 2026. Managed timelines, client and EO alignment, technical solutioning, and cross-functional production across software, embedded hardware, and physical fabrication.`,
+    challenge: `Delivering four completely different interactive games in parallel from a blank canvas — including mechanics and hardware setups our team had never built before. Every installation required full-cycle ownership from early R&D, component sourcing, and feasibility testing through custom software-hardware development and live booth execution.`,
+    execution: `• Managed parallel timelines, milestones, and regular syncs across four distinct interactive builds.
+• Led early-stage technical research, hardware sourcing, and feasibility prototyping to solve uncharted concepts from scratch.
+• Coordinated communication and alignment across the client, event organizer (EO), developers, and technical support teams.
+• Managed external fabrication vendors (including 3D printing and custom casing) to ensure physical parts integrated cleanly with embedded sensors and software.
+• Oversaw end-to-end hardware-software QA and stress testing to ensure stability under high-traffic exhibition conditions.
+• Directed on-site installation, calibration, and live operational support throughout GIIAS 2026.`,
+    deliverables: `Four custom interactive installations built for the Daihatsu GIIAS 2026 booth:
+
+• We Care For U: Interactive kiosk combining a Daihatsu service introduction video with a tap-based game where visitors tap official workshops on screen to earn points and climb a live leaderboard.
+• Find the Real U (Genuine vs. Fake): Sensor-enabled spare-part scanning kiosk where visitors scan Daihatsu components to instantly verify on screen whether each part is genuine or counterfeit.
+• The Art of U: Digital spray-paint installation where visitors customize Daihatsu K-Open, Midget X, or Rocky models using a physical spray-paint controller, with creations printed and displayed on a live art wall.
+• Dance with U: Giant interactive LED floor piano playable solo or duet, challenging visitors to step on keys in rhythm with Daihatsu's theme song ("Karena Kamu Ada Semua Jadi Mudah") to collect points.`,
+    outcome: `• Successfully delivered four distinct custom software, sensor, and embedded hardware installations simultaneously for GIIAS 2026.
+• Created a cohesive four-part visitor journey blending brand education, genuine-part awareness, creative expression, and physical gameplay.
+• Built stable, high-traffic-ready activations from scratch through end-to-end R&D, vendor fabrication, and on-site support.
+• Continued a multi-year GIIAS collaboration with Daihatsu Indonesia.`,
+    source: 'https://www.instagram.com/p/DfJS0lVEpF1/?img_index=1'
+  },
+  proj6: {
+    num: '06', title: 'BCA Gowes Kota Tua', client: 'BCA Learning Institute',
+    year: '2026', role: 'Project Manager',
+    tags: ['Gamification', 'Interactive', 'Embedded'],
+    images: [
+      'Project_Media/BCA Gowes Kota Tua/Thumbnailgowes.jpg',
+      'Project_Media/BCA Gowes Kota Tua/IMG_7526.jpg',
+      'Project_Media/BCA Gowes Kota Tua/IMG_7538.jpg'
+    ],
+    overview: `An interactive cycling game created for the BCA Learning Institute (BLI) gallery, introducing visitors to Kota Tua Jakarta while riding an actual bicycle that belonged to BCA's founder — inspired by his hobby of cycling. As players pedal through the virtual route, they answer questions about Kota Tua and collect points within a set time limit.`,
+    roleDetails: `Managed end-to-end delivery from hardware and sensor research through 3D game development, testing, and live deployment at the BLI gallery. Coordinated daily team tasks, project timelines, and ongoing alignment between the development team and the client.`,
+    challenge: `Connecting a real physical bicycle reliably to the game software — including sourcing the right sensors to accurately read both handlebar steering and wheel movement. Because the mechanics depended on the actual bicycle itself, testing could not be substituted with mock hardware and had to be calibrated and validated directly on the real bike.`,
+    execution: `• Conducted hardware and sensor research, planned project scope, and built the timeline through close discussions with the team and client.
+• Provided daily direction and task management across 3D game development and embedded sensor integration.
+• Facilitated regular review cycles with the client to align on the gallery experience and Kota Tua content.
+• Supported hands-on calibration and testing directly on the physical bicycle to ensure responsive steering and wheel tracking.
+• Oversaw on-site installation, final testing, and live launch at the BLI gallery.`,
+    deliverables: `• Sensor-integrated bicycle setup tracking real-time handlebar steering and wheel rotation.
+• Interactive 3D cycling game set in Kota Tua Jakarta, complete with timed point collection and educational trivia.
+• Live gallery-ready installation deployed at the BCA Learning Institute (BLI).`,
+    outcome: `• Successfully delivered and launched an interactive cycling game for visitors at the BCA Learning Institute (BLI) gallery.
+• Helped introduce BCA's founder story and the heritage of 1960s Kota Tua Jakarta through an engaging, hands-on museum experience.`,
+    source: ''
+  },
+  proj7: {
+    num: '07', title: 'Paddle Pop Milkiverse', client: 'Paddle Pop',
+    year: '2026', role: 'Project Manager',
+    tags: ['Gamification', 'Roblox'],
+    images: [
+      'Project_Media/Paddle Pop Milkiverse/Thumbnailmilkiverse.jpg',
+      'Project_Media/Paddle Pop Milkiverse/Slide 2.png',
+      'Project_Media/Paddle Pop Milkiverse/Slide 3.mp4',
+      'Project_Media/Paddle Pop Milkiverse/Slide 4.png',
+      'Project_Media/Paddle Pop Milkiverse/4 - Choco Magma.mp4',
+      'Project_Media/Paddle Pop Milkiverse/5 - Rainbow.mp4',
+      'Project_Media/Paddle Pop Milkiverse/6 - Milky Magic.mp4',
+      'Project_Media/Paddle Pop Milkiverse/Slide 7.mp4',
+      'Project_Media/Paddle Pop Milkiverse/2.mp4',
+      'Project_Media/Paddle Pop Milkiverse/3.mp4'
+    ],
+    overview: `A vibrant branded Roblox experience created to support the launch of Paddle Pop's new Milky Magic flavor. Designed and built end-to-end — from initial game concept and world design to 3D assets, NPCs, UI, progression, and rewards — Paddle Pop Milkiverse lets players explore flavor-themed worlds, complete challenges, and discover the product through interactive gameplay.`,
+    roleDetails: `Led the end-to-end creation and delivery of the Paddle Pop Milkiverse Roblox experience within a two-month timeline. Spearheaded initial game ideation, game design, and visual direction briefs, while coordinating closely between the client and Roblox development team through launch.`,
+    challenge: `Crafting an original game concept and multi-zone Roblox world from scratch that aligned with Paddle Pop's brand direction and Milky Magic flavor launch — while balancing rich gameplay features and a tight two-month production timeline.`,
+    execution: `• Developed the initial game concept, core gameplay loop, progression, and reward systems aligned with the Milky Magic launch.
+• Authored game design documentation, visual briefs, and creative direction for the 3D worlds, NPCs, UI, and flavor-themed zones.
+• Managed continuous back-and-forth alignment and feedback cycles between the client and Roblox development team.
+• Tracked milestones and scope across 3D asset production, gameplay mechanics, and branded educational content to hit the two-month deadline.
+• Oversaw playtesting, difficulty balancing, and final launch readiness on the Roblox platform.`,
+    deliverables: `A full branded Roblox game experience created for the Paddle Pop Milky Magic launch:
+
+• Three Flavor-Themed Zones (3 Stages): Choco Magma, Rainbow, and Milky Magic — each featuring Normal and Fast Tracks across three difficulty levels.
+• Interactive Gameplay & Progression: Obstacle courses (obbies), branded educational questions, boosters, collectible ice cream sticks, hidden letter hunts, and daily quests.
+• Custom 3D World & Reward System: Bespoke 3D assets, NPCs, UI, and an in-game point reward system for unlocking costumes and pet blind boxes.`,
+    outcome: `• Successfully launched the Paddle Pop Milkiverse experience on Roblox within the two-month delivery timeline.
+• Delivered an end-to-end branded game world supporting the Milky Magic flavor launch with multi-stage gameplay, progression, and rewards.
+• Continued an ongoing, multi-year Roblox collaboration with Paddle Pop.`,
+    source: 'https://www.instagram.com/p/DbIQU7pkj7w/?img_index=7'
+  },
+  proj8: {
+    num: '08', title: 'Interactive Particle System for BCA Solitaire', client: 'BCA',
+    year: '2026', role: 'Project Manager',
+    tags: ['Interactive'],
+    images: [
+      'Project_Media/Interactive Particle System for BCA Solitaire/Thumbnailimlek.jpg',
+      'Project_Media/Interactive Particle System for BCA Solitaire/IMG_2504.jpg',
+      'Project_Media/Interactive Particle System for BCA Solitaire/IMG_3057.jpg',
+      'Project_Media/Interactive Particle System for BCA Solitaire/IMG_E2456.JPG'
+    ],
+    videoSrc: 'https://youtube.com/shorts/XXMaQHwIJF8?feature=share',
+    videoType: 'embed',
+    overview: `An immersive interactive LED wall installation created in collaboration with Argo Visual for BCA Solitaire's Chinese New Year celebration, "Dynasty of Tomorrow." Designed for VIP guests, the experience featured motion-tracking glowing particles that followed visitors along the screen and transformed at the center into auspicious Lunar New Year symbols — a horse, phoenix, and koi fish — turning each guest into a living part of the artwork.`,
+    roleDetails: `Led end-to-end project delivery within a one-week preparation window, coordinating closely between the client, creative partner Argo Visual, and internal development and technical teams. Oversaw rapid scheduling, visual-technical alignment, on-site LED calibration, and live readiness for a high-profile VIP celebration.`,
+    challenge: `Delivering a polished, responsive motion-tracking particle installation suitable for BCA Solitaire's VIP Chinese New Year event with only one week of preparation. Aligning creative visuals, real-time tracking sensors, smooth symbol morphing, and on-site LED wall integration left zero margin for error during the live event.`,
+    execution: `• Compressed planning, scoping, and daily milestones to take the installation from brief to live readiness within one week.
+• Coordinated close collaboration between internal developers, creative partner Argo Visual, and the client team.
+• Managed rapid iteration and motion-tracking calibration so glowing particles followed guest footsteps smoothly and morphed accurately at the center zone.
+• Oversaw on-site LED wall setup, sensor alignment, and full technical rehearsal before VIP guests arrived.
+• Supported live event-day operations to guarantee a seamless, uninterrupted experience throughout the celebration.`,
+    deliverables: `A bespoke Lunar New Year interactive installation suite built for BCA Solitaire's VIP "Dynasty of Tomorrow" celebration:
+
+• Interactive Particle LED Wall: Real-time motion-tracking LED display where glowing particles follow guests from the side of the screen and morph at the center into auspicious symbols (Horse, Phoenix, and Koi Fish).
+• Custom Stage & Visual Integration: Layered Chinese New Year palace aesthetic combining physical foreground framing with dynamic digital particle artwork.
+• Event Photo Booth & LED Pillar Display: Branded Dynasty of Tomorrow photo booth whose portraits were displayed live across a multi-panel vertical LED pillar.`,
+    outcome: `• Successfully delivered and launched a high-impact interactive installation within a one-week preparation window.
+• Elevated BCA Solitaire's VIP Chinese New Year celebration by turning distinguished guests into an active, memorable part of the visual artwork.
+• Strengthened ongoing collaboration with Bank BCA and production partners through smooth event-day execution.`,
+    source: 'https://www.instagram.com/p/DWYPRGgTaTd/'
+  },
+  proj9: {
+    num: '09', title: 'Customized AI for Wardah "Bigger Better"', client: 'Wardah',
+    year: '2024', role: 'Project Manager',
+    tags: ['AI', 'Interactive', 'Embedded'],
+    images: [
+      'Project_Media/Customized AI for Wardah "Bigger Better"/Thumbnailwardah.jpg',
+      'Project_Media/Customized AI for Wardah "Bigger Better"/AtXytFtMHvC7Y8XRHjWUXsFHpduz4TPbrbbeMBn1.jpg',
+      'Project_Media/Customized AI for Wardah "Bigger Better"/IMG_9353.jpg',
+      'Project_Media/Customized AI for Wardah "Bigger Better"/IMG_9400.jpg',
+      'Project_Media/Customized AI for Wardah "Bigger Better"/Z8QzY83jYNg3t1ZwiyggbPBj2Cs2pzQf3EVp8cxi.jpg',
+      'Project_Media/Customized AI for Wardah "Bigger Better"/o9fJEWBbA0Ca0ET5Xu8TWM4aMp2KiRB6TbGqbfdV.jpg'
+    ],
+    videoSrc: 'https://youtube.com/shorts/sFde3Pfl2pI?feature=share',
+    videoType: 'embed',
+    overview: `An AI-powered interactive activation created for Wardah's "Bigger Better" campaign, turning a trampoline jump challenge into a high-energy, measurable brand experience. Going beyond conventional Q&A AI, the installation combined custom AI detection and sensors to identify helmet-wearing participants and measure their jump height in real time.`,
+    roleDetails: `Led end-to-end delivery from rapid R&D through on-site installation in approximately six working days. Coordinated technical exploration, sensor and software integration, tight daily milestones, and live activation readiness with the team and client.`,
+    challenge: `Taking a custom AI and sensor-driven physical installation from initial research all the way to on-site deployment in roughly six working days. Accurately detecting helmet-wearing participants in rapid mid-air motion — and measuring real-time jump height consistently — required fast R&D, hardware-software calibration, and reliable testing under an ultra-tight deadline.`,
+    execution: `• Led rapid technical research and feasibility testing to choose the right AI detection and sensor approach within a six-working-day window.
+• Managed tightly compressed daily milestones from prototyping and calibration through on-site setup.
+• Coordinated alignment between developers, hardware setup, and the client team for the "Bigger Better" campaign experience.
+• Oversaw live jump testing to fine-tune helmet detection accuracy and consistent jump-height measurement.
+• Directed on-site installation, final QA checks, and readiness before the activation opened to visitors.`,
+    deliverables: `• Customized AI detection system configured to recognize helmet-wearing participants on the trampoline.
+• Sensor-integrated height-tracking application measuring real-time jump height for each participant.
+• Live interactive trampoline challenge installation deployed for Wardah's "Bigger Better" campaign.`,
+    outcome: `• Successfully took a custom AI and sensor installation from early R&D to live on-site deployment in approximately six working days.
+• Showcased an inventive use of AI beyond standard chat or Q&A by turning it into an energetic, physical brand activation.
+• Delivered a responsive, engaging trampoline experience supporting Wardah's "Bigger Better" campaign.`,
+    source: 'https://unictive.com/titan/detail/NORQ'
   }
 };
 
 // ── Slideshow ──
 var currentSlide = 0;
+function buildSlideMedia(src, altText) {
+  var safeSrc = escapeHTML(encodeURI(src));
+  if (/\.mp4$/i.test(src)) {
+    return '<video controls playsinline preload="metadata"><source src="' + safeSrc + '" type="video/mp4">Your browser does not support video playback.</video>';
+  }
+  return '<img src="' + safeSrc + '" alt="' + escapeHTML(altText) + '" onload="this.classList.add(this.naturalWidth >= this.naturalHeight ? \'is-landscape\' : \'is-portrait\')">';
+}
+
 function buildSlideshow(images, title) {
   if (!images || images.length === 0) {
     return '<div class="modal-slideshow"><div class="slide active"><div class="slide-placeholder"><span>◻</span>Project images coming soon</div></div></div>';
   }
   if (images.length === 1) {
-    return '<div class="modal-slideshow"><div class="slide active"><img src="' + images[0] + '" alt="' + title + '"></div></div>';
+    return '<div class="modal-slideshow"><div class="slide active">' + buildSlideMedia(images[0], title) + '</div></div>';
   }
   var slides = images.map(function(src, i) {
-    return '<div class="slide' + (i === 0 ? ' active' : '') + '"><img src="' + src + '" alt="' + title + ' ' + (i+1) + '"></div>';
+    return '<div class="slide' + (i === 0 ? ' active' : '') + '">' + buildSlideMedia(src, title + ' ' + (i+1)) + '</div>';
   }).join('');
   var dots = images.map(function(_, i) {
     return '<button class="slide-dot' + (i === 0 ? ' active' : '') + '" onclick="goSlide(' + i + ')"></button>';
@@ -868,6 +1127,7 @@ function goSlide(n) {
   var dots = document.querySelectorAll('#slideshow .slide-dot');
   var counter = document.getElementById('slideCounter');
   if (!slides.length) return;
+  document.querySelectorAll('#slideshow video').forEach(function(v) { v.pause(); });
   slides[currentSlide].classList.remove('active');
   dots[currentSlide].classList.remove('active');
   currentSlide = (n + slides.length) % slides.length;
@@ -919,6 +1179,8 @@ function openModal(id) {
 }
 
 function closeModal() {
+  document.querySelectorAll('#modalContent video').forEach(function(v) { v.pause(); });
+  document.getElementById('modalContent').innerHTML = '';
   document.getElementById('modalOverlay').classList.remove('open');
   document.body.style.overflow = '';
   currentSlide = 0;
